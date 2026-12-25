@@ -34,6 +34,6 @@
 		"gulp-uglify": "^3.0.2",
 		"license-checker-rseidelsohn": "^5.0.1",
 		"marked": "^18.3.0",
-		"sass": "^1.108.2"
+		"sass": "^2.3.0"
 	}
 }
